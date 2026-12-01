@@ -8,17 +8,22 @@
       "updated": "2026-04-05"
     },
     "rakuten": {
-      "price": 1727,
+      "price": 1299,
       "in_stock": true,
-      "url": "https://item.rakuten.co.jp/fukuroku-1/sjrefzamimcr65c3bttasdlrxy/?rafcid=wsc_i_is_6aac1a36-6441-4ac4-8287-cd6f6263f658",
-      "updated": "2026-11-30"
+      "url": "https://item.rakuten.co.jp/mber/eva-gc0467/?rafcid=wsc_i_is_6aac1a36-6441-4ac4-8287-cd6f6263f658",
+      "updated": "2026-12-01"
     },
     "cheapest": {
       "store": "rakuten",
-      "price": 1727
+      "price": 1299
     }
   },
   "history": [
+    {
+      "date": "2026-12-01",
+      "amazon": 11980,
+      "rakuten": 1299
+    },
     {
       "date": "2026-11-30",
       "amazon": 11980,
@@ -466,11 +471,6 @@
     },
     {
       "date": "2026-09-02",
-      "amazon": 11980,
-      "rakuten": 1479
-    },
-    {
-      "date": "2026-09-01",
       "amazon": 11980,
       "rakuten": 1479
     }

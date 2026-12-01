@@ -8,17 +8,22 @@
       "updated": "2026-04-18"
     },
     "rakuten": {
-      "price": 15250,
+      "price": 27520,
       "in_stock": true,
-      "url": "https://item.rakuten.co.jp/harison-r/3984-007984/?rafcid=wsc_i_is_6aac1a36-6441-4ac4-8287-cd6f6263f658",
-      "updated": "2026-11-30"
+      "url": "https://item.rakuten.co.jp/akibasoko/4549980651889/?rafcid=wsc_i_is_6aac1a36-6441-4ac4-8287-cd6f6263f658",
+      "updated": "2026-12-01"
     },
     "cheapest": {
-      "store": "rakuten",
-      "price": 15250
+      "store": "amazon",
+      "price": 25000
     }
   },
   "history": [
+    {
+      "date": "2026-12-01",
+      "amazon": 25000,
+      "rakuten": 27520
+    },
     {
       "date": "2026-11-30",
       "amazon": 25000,
@@ -466,11 +471,6 @@
     },
     {
       "date": "2026-09-02",
-      "amazon": 25000,
-      "rakuten": 14960
-    },
-    {
-      "date": "2026-09-01",
       "amazon": 25000,
       "rakuten": 14960
     }
