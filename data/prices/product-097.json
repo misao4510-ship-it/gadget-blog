@@ -8,17 +8,22 @@
       "updated": "2026-04-18"
     },
     "rakuten": {
-      "price": 1487,
+      "price": 1499,
       "in_stock": true,
       "url": "https://item.rakuten.co.jp/ouchikenko/nv4hlak6fujwjcrnbu5wwezari/?rafcid=wsc_i_is_6aac1a36-6441-4ac4-8287-cd6f6263f658",
-      "updated": "2026-12-01"
+      "updated": "2026-12-03"
     },
     "cheapest": {
       "store": "rakuten",
-      "price": 1487
+      "price": 1499
     }
   },
   "history": [
+    {
+      "date": "2026-12-03",
+      "amazon": 39800,
+      "rakuten": 1499
+    },
     {
       "date": "2026-12-01",
       "amazon": 39800,
@@ -461,16 +466,6 @@
     },
     {
       "date": "2026-09-04",
-      "amazon": 39800,
-      "rakuten": 29800
-    },
-    {
-      "date": "2026-09-03",
-      "amazon": 39800,
-      "rakuten": 29800
-    },
-    {
-      "date": "2026-09-02",
       "amazon": 39800,
       "rakuten": 29800
     }

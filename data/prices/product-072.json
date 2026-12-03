@@ -20,6 +20,11 @@
   },
   "history": [
     {
+      "date": "2026-12-03",
+      "amazon": 758,
+      "rakuten": 880
+    },
+    {
       "date": "2026-12-01",
       "amazon": 758,
       "rakuten": 880
@@ -461,16 +466,6 @@
     },
     {
       "date": "2026-09-04",
-      "amazon": 758,
-      "rakuten": 880
-    },
-    {
-      "date": "2026-09-03",
-      "amazon": 758,
-      "rakuten": 880
-    },
-    {
-      "date": "2026-09-02",
       "amazon": 758,
       "rakuten": 880
     }
