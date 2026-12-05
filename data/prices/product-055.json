@@ -8,17 +8,22 @@
       "updated": "2026-04-07"
     },
     "rakuten": {
-      "price": 5700,
+      "price": 5480,
       "in_stock": true,
-      "url": "https://item.rakuten.co.jp/omichi-store/ogwpupzrvyq7ktegva3idvbfd4/?rafcid=wsc_i_is_6aac1a36-6441-4ac4-8287-cd6f6263f658",
-      "updated": "2026-12-04"
+      "url": "https://item.rakuten.co.jp/hanamaru-shouten/20250506154122_105/?rafcid=wsc_i_is_6aac1a36-6441-4ac4-8287-cd6f6263f658",
+      "updated": "2026-12-05"
     },
     "cheapest": {
       "store": "rakuten",
-      "price": 5700
+      "price": 5480
     }
   },
   "history": [
+    {
+      "date": "2026-12-05",
+      "amazon": 5980,
+      "rakuten": 5480
+    },
     {
       "date": "2026-12-04",
       "amazon": 5980,
@@ -463,11 +468,6 @@
       "date": "2026-09-06",
       "amazon": 5980,
       "rakuten": 5800
-    },
-    {
-      "date": "2026-09-05",
-      "amazon": 5980,
-      "rakuten": 4250
     }
   ]
 }

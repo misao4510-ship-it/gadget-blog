@@ -8,17 +8,22 @@
       "updated": "2026-04-17"
     },
     "rakuten": {
-      "price": 6424,
+      "price": 6431,
       "in_stock": true,
       "url": "https://item.rakuten.co.jp/ksdenki/4570188382190/?rafcid=wsc_i_is_6aac1a36-6441-4ac4-8287-cd6f6263f658",
-      "updated": "2026-12-04"
+      "updated": "2026-12-05"
     },
     "cheapest": {
       "store": "rakuten",
-      "price": 6424
+      "price": 6431
     }
   },
   "history": [
+    {
+      "date": "2026-12-05",
+      "amazon": 9990,
+      "rakuten": 6431
+    },
     {
       "date": "2026-12-04",
       "amazon": 9990,
@@ -463,11 +468,6 @@
       "date": "2026-09-06",
       "amazon": 9990,
       "rakuten": 8480
-    },
-    {
-      "date": "2026-09-05",
-      "amazon": 9990,
-      "rakuten": 8481
     }
   ]
 }

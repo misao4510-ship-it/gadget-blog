@@ -8,17 +8,22 @@
       "updated": "2026-04-05"
     },
     "rakuten": {
-      "price": 2200,
+      "price": 3630,
       "in_stock": true,
-      "url": "https://item.rakuten.co.jp/auc-vector/165-502604240026/?rafcid=wsc_i_is_6aac1a36-6441-4ac4-8287-cd6f6263f658",
-      "updated": "2026-12-04"
+      "url": "https://item.rakuten.co.jp/auc-aone/ss9364/?rafcid=wsc_i_is_6aac1a36-6441-4ac4-8287-cd6f6263f658",
+      "updated": "2026-12-05"
     },
     "cheapest": {
-      "store": "rakuten",
-      "price": 2200
+      "store": "amazon",
+      "price": 3280
     }
   },
   "history": [
+    {
+      "date": "2026-12-05",
+      "amazon": 3280,
+      "rakuten": 3630
+    },
     {
       "date": "2026-12-04",
       "amazon": 3280,
@@ -461,11 +466,6 @@
     },
     {
       "date": "2026-09-06",
-      "amazon": 3280,
-      "rakuten": 3200
-    },
-    {
-      "date": "2026-09-05",
       "amazon": 3280,
       "rakuten": 3200
     }
