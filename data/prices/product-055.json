@@ -8,17 +8,22 @@
       "updated": "2026-04-07"
     },
     "rakuten": {
-      "price": 5480,
+      "price": 5800,
       "in_stock": true,
-      "url": "https://item.rakuten.co.jp/hanamaru-shouten/20250506154122_105/?rafcid=wsc_i_is_6aac1a36-6441-4ac4-8287-cd6f6263f658",
-      "updated": "2026-12-07"
+      "url": "https://item.rakuten.co.jp/pippi-store/ycvq5jby32vt4notothscrfmra/?rafcid=wsc_i_is_6aac1a36-6441-4ac4-8287-cd6f6263f658",
+      "updated": "2026-12-08"
     },
     "cheapest": {
       "store": "rakuten",
-      "price": 5480
+      "price": 5800
     }
   },
   "history": [
+    {
+      "date": "2026-12-08",
+      "amazon": 5980,
+      "rakuten": 5800
+    },
     {
       "date": "2026-12-07",
       "amazon": 5980,
@@ -461,11 +466,6 @@
     },
     {
       "date": "2026-09-09",
-      "amazon": 5980,
-      "rakuten": 5800
-    },
-    {
-      "date": "2026-09-08",
       "amazon": 5980,
       "rakuten": 5800
     }
