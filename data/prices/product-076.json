@@ -8,17 +8,22 @@
       "updated": "2026-04-08"
     },
     "rakuten": {
-      "price": 395,
+      "price": 389,
       "in_stock": true,
-      "url": "https://item.rakuten.co.jp/kk1206/syoku00248/?rafcid=wsc_i_is_6aac1a36-6441-4ac4-8287-cd6f6263f658",
-      "updated": "2026-12-08"
+      "url": "https://item.rakuten.co.jp/lictools/eiyoukan-2/?rafcid=wsc_i_is_6aac1a36-6441-4ac4-8287-cd6f6263f658",
+      "updated": "2026-12-09"
     },
     "cheapest": {
       "store": "rakuten",
-      "price": 395
+      "price": 389
     }
   },
   "history": [
+    {
+      "date": "2026-12-09",
+      "amazon": 856,
+      "rakuten": 389
+    },
     {
       "date": "2026-12-08",
       "amazon": 856,
@@ -463,11 +468,6 @@
       "date": "2026-09-10",
       "amazon": 856,
       "rakuten": 395
-    },
-    {
-      "date": "2026-09-09",
-      "amazon": 856,
-      "rakuten": 399
     }
   ]
 }

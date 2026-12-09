@@ -8,17 +8,22 @@
       "updated": "2026-04-08"
     },
     "rakuten": {
-      "price": 3893,
+      "price": 3980,
       "in_stock": true,
-      "url": "https://item.rakuten.co.jp/mkslpulp/muydig3ivjgx6tauyoxb7xi2i4/?rafcid=wsc_i_is_6aac1a36-6441-4ac4-8287-cd6f6263f658",
-      "updated": "2026-12-08"
+      "url": "https://item.rakuten.co.jp/keynice/xln-383-copy/?rafcid=wsc_i_is_6aac1a36-6441-4ac4-8287-cd6f6263f658",
+      "updated": "2026-12-09"
     },
     "cheapest": {
-      "store": "rakuten",
-      "price": 3893
+      "store": "amazon",
+      "price": 3974
     }
   },
   "history": [
+    {
+      "date": "2026-12-09",
+      "amazon": 3974,
+      "rakuten": 3980
+    },
     {
       "date": "2026-12-08",
       "amazon": 3974,
@@ -461,11 +466,6 @@
     },
     {
       "date": "2026-09-10",
-      "amazon": 3974,
-      "rakuten": 3680
-    },
-    {
-      "date": "2026-09-09",
       "amazon": 3974,
       "rakuten": 3680
     }
