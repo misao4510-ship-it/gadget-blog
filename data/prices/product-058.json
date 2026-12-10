@@ -8,17 +8,22 @@
       "updated": "2026-04-07"
     },
     "rakuten": {
-      "price": 2000,
+      "price": 1714,
       "in_stock": true,
-      "url": "https://item.rakuten.co.jp/lilishop6-store/34ajkrpysxiahug3ce7g6j25ey/?rafcid=wsc_i_is_6aac1a36-6441-4ac4-8287-cd6f6263f658",
-      "updated": "2026-12-09"
+      "url": "https://item.rakuten.co.jp/ever-leaf/s-b0f9nqb6l4-20251105/?rafcid=wsc_i_is_6aac1a36-6441-4ac4-8287-cd6f6263f658",
+      "updated": "2026-12-10"
     },
     "cheapest": {
       "store": "rakuten",
-      "price": 2000
+      "price": 1714
     }
   },
   "history": [
+    {
+      "date": "2026-12-10",
+      "amazon": 12650,
+      "rakuten": 1714
+    },
     {
       "date": "2026-12-09",
       "amazon": 12650,
@@ -461,11 +466,6 @@
     },
     {
       "date": "2026-09-11",
-      "amazon": 12650,
-      "rakuten": 1980
-    },
-    {
-      "date": "2026-09-10",
       "amazon": 12650,
       "rakuten": 1980
     }
