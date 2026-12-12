@@ -8,17 +8,22 @@
       "updated": "2026-04-07"
     },
     "rakuten": {
-      "price": 1572,
+      "price": 913,
       "in_stock": true,
-      "url": "https://item.rakuten.co.jp/la-graine/5xavsnyxw4okoyfe2yuybauyuy/?rafcid=wsc_i_is_6aac1a36-6441-4ac4-8287-cd6f6263f658",
-      "updated": "2026-12-11"
+      "url": "https://item.rakuten.co.jp/crestshop/hjjh820260601/?rafcid=wsc_i_is_6aac1a36-6441-4ac4-8287-cd6f6263f658",
+      "updated": "2026-12-12"
     },
     "cheapest": {
       "store": "rakuten",
-      "price": 1572
+      "price": 913
     }
   },
   "history": [
+    {
+      "date": "2026-12-12",
+      "amazon": 12650,
+      "rakuten": 913
+    },
     {
       "date": "2026-12-11",
       "amazon": 12650,
@@ -461,11 +466,6 @@
     },
     {
       "date": "2026-09-13",
-      "amazon": 12650,
-      "rakuten": 1980
-    },
-    {
-      "date": "2026-09-12",
       "amazon": 12650,
       "rakuten": 1980
     }
