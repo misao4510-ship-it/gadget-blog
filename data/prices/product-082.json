@@ -8,10 +8,10 @@
       "updated": "2026-04-17"
     },
     "rakuten": {
-      "price": 10900,
+      "price": 10899,
       "in_stock": true,
-      "url": "https://item.rakuten.co.jp/shimecpfp/a2688n42/?rafcid=wsc_i_is_6aac1a36-6441-4ac4-8287-cd6f6263f658",
-      "updated": "2026-12-13"
+      "url": "https://item.rakuten.co.jp/harison-r/3984-007985/?rafcid=wsc_i_is_6aac1a36-6441-4ac4-8287-cd6f6263f658",
+      "updated": "2026-12-14"
     },
     "cheapest": {
       "store": "amazon",
@@ -19,6 +19,11 @@
     }
   },
   "history": [
+    {
+      "date": "2026-12-14",
+      "amazon": 8990,
+      "rakuten": 10899
+    },
     {
       "date": "2026-12-13",
       "amazon": 8990,
@@ -463,11 +468,6 @@
       "date": "2026-09-15",
       "amazon": 8990,
       "rakuten": 7988
-    },
-    {
-      "date": "2026-09-14",
-      "amazon": 8990,
-      "rakuten": 8348
     }
   ]
 }
