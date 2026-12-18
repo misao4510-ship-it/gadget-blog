@@ -8,17 +8,22 @@
       "updated": "2026-04-08"
     },
     "rakuten": {
-      "price": 2780,
+      "price": 3680,
       "in_stock": true,
       "url": "https://item.rakuten.co.jp/pykespeak/p0244z/?rafcid=wsc_i_is_6aac1a36-6441-4ac4-8287-cd6f6263f658",
-      "updated": "2026-12-17"
+      "updated": "2026-12-18"
     },
     "cheapest": {
-      "store": "rakuten",
-      "price": 2780
+      "store": "amazon",
+      "price": 3062
     }
   },
   "history": [
+    {
+      "date": "2026-12-18",
+      "amazon": 3062,
+      "rakuten": 3680
+    },
     {
       "date": "2026-12-17",
       "amazon": 3062,
@@ -461,11 +466,6 @@
     },
     {
       "date": "2026-09-19",
-      "amazon": 3062,
-      "rakuten": 1820
-    },
-    {
-      "date": "2026-09-18",
       "amazon": 3062,
       "rakuten": 1820
     }
