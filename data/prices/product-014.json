@@ -8,17 +8,22 @@
       "updated": "2026-04-05"
     },
     "rakuten": {
-      "price": 4998,
+      "price": 2980,
       "in_stock": true,
-      "url": "https://item.rakuten.co.jp/koizumi-onlineshop/ko4908b/?rafcid=wsc_i_is_6aac1a36-6441-4ac4-8287-cd6f6263f658",
-      "updated": "2026-12-18"
+      "url": "https://item.rakuten.co.jp/bigoff-higashinakano/tf-justine-ko34-used/?rafcid=wsc_i_is_6aac1a36-6441-4ac4-8287-cd6f6263f658",
+      "updated": "2026-12-19"
     },
     "cheapest": {
-      "store": "amazon",
-      "price": 3280
+      "store": "rakuten",
+      "price": 2980
     }
   },
   "history": [
+    {
+      "date": "2026-12-19",
+      "amazon": 3280,
+      "rakuten": 2980
+    },
     {
       "date": "2026-12-18",
       "amazon": 3280,
@@ -461,11 +466,6 @@
     },
     {
       "date": "2026-09-20",
-      "amazon": 3280,
-      "rakuten": 3999
-    },
-    {
-      "date": "2026-09-19",
       "amazon": 3280,
       "rakuten": 3999
     }
