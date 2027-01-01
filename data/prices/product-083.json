@@ -8,17 +8,22 @@
       "updated": "2026-04-17"
     },
     "rakuten": {
-      "price": 4930,
+      "price": 6230,
       "in_stock": true,
       "url": "https://item.rakuten.co.jp/goodsstreet/b0hpf62qdz-c6/?rafcid=wsc_i_is_6aac1a36-6441-4ac4-8287-cd6f6263f658",
-      "updated": "2026-12-31"
+      "updated": "2027-01-01"
     },
     "cheapest": {
       "store": "rakuten",
-      "price": 4930
+      "price": 6230
     }
   },
   "history": [
+    {
+      "date": "2027-01-01",
+      "amazon": 7500,
+      "rakuten": 6230
+    },
     {
       "date": "2026-12-31",
       "amazon": 7500,
@@ -461,11 +466,6 @@
     },
     {
       "date": "2026-10-03",
-      "amazon": 7500,
-      "rakuten": 6580
-    },
-    {
-      "date": "2026-10-02",
       "amazon": 7500,
       "rakuten": 6580
     }
